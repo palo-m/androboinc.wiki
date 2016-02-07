@@ -18,7 +18,7 @@ If your BOINC is running, stop it.
 
 By default, the BOINC data directory on Mac OS X is `/Library/Application Support/BOINC Data`. To set the password, open this directory in Finder:
 
-[[images/MacOSX_BOINCDataDir.png|alt=OS-X BOINC data dir]]
+[[images/OSX_BOINCDataDir.png|alt=OS-X BOINC data dir]]
 
 You will see file `gui_rpc_auth.cfg` in the directory. Open the file in text editor and set your password here (overwrite the string which was generated at installation time).
 
@@ -31,17 +31,17 @@ Do not restart the computer yet (as mentioned in last step of instructions), but
 ## 4. Make BOINC client accessible via network
 
 First, set permissions to service configuration, so you can edit them. In terminal type:
-```
+```shell
 sudo chmod u+w /Library/LaunchDaemons/edu.berkeley.boinc.plist
 ```
 
 Then edit the file:
-```
+```shell
 sudo nano /Library/LaunchDaemons/edu.berkeley.boinc.plist
 ```
 
 You must add parameter `--allow_remote_gui_rpc`, so the file will finally look like:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -76,7 +76,7 @@ Finally, restart your computer after modification of the file.
 ## 5. Verify the system service and password
 
 After restart, your BOINC should be running as a system service and should be protected by password. To verify system service, open the terminal and type:
-```
+```shell
 sudo launchctl list edu.berkeley.boinc
 ```
 You should see something like:
