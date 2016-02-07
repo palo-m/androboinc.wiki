@@ -4,11 +4,11 @@ _(Most probably the BOINC is already installed on your computer; In such case yo
 
 The BOINC Installer for Mac OS X will guide you through the installation. It's pretty straight-forward.
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_Installer.png](http://androboinc.googlecode.com/svn/www/MacOSX_Installer.png)
+[[images/OSX_Installer.png|alt=OS-X installer]]
 
 Right after installation you should see the following dialogue:
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_AfterInstall.png](http://androboinc.googlecode.com/svn/www/MacOSX_AfterInstall.png)
+[[images/OSX_AfterInstall.png|alt=OS-X after install]]
 
 You should answer "Allow" here.
 
@@ -18,7 +18,7 @@ If your BOINC is running, stop it.
 
 By default, the BOINC data directory on Mac OS X is `/Library/Application Support/BOINC Data`. To set the password, open this directory in Finder:
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_BOINCDataDir.png](http://androboinc.googlecode.com/svn/www/MacOSX_BOINCDataDir.png)
+[[images/MacOSX_BOINCDataDir.png|alt=OS-X BOINC data dir]]
 
 You will see file `gui_rpc_auth.cfg` in the directory. Open the file in text editor and set your password here (overwrite the string which was generated at installation time).
 
@@ -109,14 +109,14 @@ If you installed BOINC according to chapter 1, you already allowed access to BOI
 
 Open the `System Preferences` in Apple menu, then choose `Security` icon. In the Firewall tab select `Advanced` button. Make sure that for `boinc` the incoming connections are allowed:
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_FirewallSettings.png](http://androboinc.googlecode.com/svn/www/MacOSX_FirewallSettings.png)
+[[images/OSX_FirewallSettings.png|alt=OS-X firewall settings]]
 
 If there's no boinc entry in the list, you have to add it. Open /Applications in Finder. Find the BOINCManager.app there, press right mouse button and select `Show Package Contents`.
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_FirewallAdd.png](http://androboinc.googlecode.com/svn/www/MacOSX_FirewallAdd.png)
+[[images/OSX_FirewallAdd.png|alt=OS-X firewall add]]
 
 In the newly opened window go into Contents and then into Resources. You will see the boinc there.
 
-![http://androboinc.googlecode.com/svn/www/MacOSX_BOINCClient.png](http://androboinc.googlecode.com/svn/www/MacOSX_BOINCClient.png)
+[[images/OSX_BOINCClient.png|alt=OS-X boinc client]]
 
 Drag `boinc` to the list of firewall rules, so `boinc` will appear there and you can select `Allow incoming connections`.

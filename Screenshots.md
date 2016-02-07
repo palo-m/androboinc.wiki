@@ -1,9 +1,9 @@
 #### Example of 4 tabs:
 
-![http://androboinc.googlecode.com/svn/www/projects.png](http://androboinc.googlecode.com/svn/www/projects.png)
-![http://androboinc.googlecode.com/svn/www/tasks.png](http://androboinc.googlecode.com/svn/www/tasks.png)
-![http://androboinc.googlecode.com/svn/www/transfers_menu.png](http://androboinc.googlecode.com/svn/www/transfers_menu.png)
-![http://androboinc.googlecode.com/svn/www/messages.png](http://androboinc.googlecode.com/svn/www/messages.png)
+[[images/projects.png]]
+[[images/tasks.png]]
+[[images/transfers_menu.png]]
+[[images/messages.png]]
 
 
 ---
@@ -11,8 +11,8 @@
 
 #### Context menu:
 
-![http://androboinc.googlecode.com/svn/www/projects_ctx_menu.png](http://androboinc.googlecode.com/svn/www/projects_ctx_menu.png)
-![http://androboinc.googlecode.com/svn/www/tasks_ctx_menu.png](http://androboinc.googlecode.com/svn/www/tasks_ctx_menu.png)
+[[images/projects_ctx_menu.png]]
+[[images/tasks_ctx_menu.png]]
 
 
 ---
@@ -20,8 +20,8 @@
 
 #### Manage client and Preferences:
 
-![http://androboinc.googlecode.com/svn/www/manage.png](http://androboinc.googlecode.com/svn/www/manage.png)
-![http://androboinc.googlecode.com/svn/www/preferences.png](http://androboinc.googlecode.com/svn/www/preferences.png)
+[[images/manage.png]]
+[[images/preferences.png]]
 
 
 ---
@@ -29,8 +29,8 @@
 
 #### Landscape orientation:
 
-![http://androboinc.googlecode.com/svn/www/landscape_projects.png](http://androboinc.googlecode.com/svn/www/landscape_projects.png)
+[[images/landscape_projects.png]]
 
-![http://androboinc.googlecode.com/svn/www/landscape_tasks.png](http://androboinc.googlecode.com/svn/www/landscape_tasks.png)
+[[images/landscape_tasks.png]]
 
-![http://androboinc.googlecode.com/svn/www/landscape_messages_menu.png](http://androboinc.googlecode.com/svn/www/landscape_messages_menu.png)
+[[images/landscape_messages_menu.png]]

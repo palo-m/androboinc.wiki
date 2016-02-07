@@ -6,11 +6,11 @@ _(If the BOINC is already installed as a service, this section can be skipped.)_
 
 When running BOINC installer, one step is important for installation as a service:
 
-![http://androboinc.googlecode.com/svn/www/WinXP_Install1.png](http://androboinc.googlecode.com/svn/www/WinXP_Install1.png)
+[[images/WinXP_Install1.png]]
 
 The installation as a service is hidden behind option "Protected application execution" which is disabled in default and also grayed out. The button "Advanced" must be selected to be able to change this option.
 
-![http://androboinc.googlecode.com/svn/www/WinXP_Install2.png](http://androboinc.googlecode.com/svn/www/WinXP_Install2.png)
+[[images/WinXP_Install2.png]]
 
 _Note: The "Data directory" option will be used in later steps, so it is good idea to remember the directory. By default it should be `C:\Documents and Settings\All Users\Application Data\BOINC` on Windows XP and `C:\ProgramData\BOINC` on Windows 7._
 
@@ -33,7 +33,7 @@ In Registry editor navigate to the key:
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\BOINC
 ```
 
-![http://androboinc.googlecode.com/svn/www/WinXP_Config1.png](http://androboinc.googlecode.com/svn/www/WinXP_Config1.png)
+[[images/WinXP_Config1.png]]
 
 If this key does not exist, then BOINC is not installed as a service. Try to reboot the computer and if it does not help, you must unistall BOINC and install it as a service (see installation part above).
 
@@ -47,7 +47,7 @@ This should be modified by appending `-allow_remote_gui_rpc`, so finally the val
 "C:\Program Files\BOINC\boinc.exe" -daemon -allow_remote_gui_rpc
 ```
 
-![http://androboinc.googlecode.com/svn/www/WinXP_Config2.png](http://androboinc.googlecode.com/svn/www/WinXP_Config2.png)
+[[images/WinXP_Config2.png]]
 
 _Note: Do not try to change existing string, just add the new parameter after it. The path to program must remain same, otherwise BOINC client will not be able to start as a service._
 
